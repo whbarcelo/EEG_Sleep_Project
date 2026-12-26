@@ -1,0 +1,15 @@
+# Data and preprocessed arrays (large; regenerate with preprocess.py)
+data/
+*.npy
+*.edf
+
+# Trained model weights
+*.pt
+
+# Python environment and cache
+.venv/
+__pycache__/
+
+# Editor and OS files
+.vscode/
+.DS_Store
